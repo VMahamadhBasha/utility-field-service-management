@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0d57e7aaa8f413107f44185d1cb9e651" label="Outage" max_length="40" name="x_1966159_utilit_0_outage" type="collection">
-        <element label="Work Orders" max_length="32" name="work_orders" reference="x_1966159_utilit_0_work_orders" type="reference"/>
-        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
-        <element label="area" max_length="32" name="area" reference="x_1966159_utilit_0_area" type="reference"/>
+        <element label="Short description" max_length="255" name="short_description" type="string_full_utf8"/>
         <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
-        <element label="Opened at" max_length="40" name="opened_at" type="glide_date_time"/>
         <element choice="1" label="state" max_length="40" name="state" type="choice">
             <choice/>
         </element>
+        <element label="Opened at" max_length="40" name="opened_at" type="glide_date_time"/>
+        <element label="Work Orders" max_length="32" name="work_orders" reference="x_1966159_utilit_0_work_orders" type="reference"/>
         <element label="Resolved at" max_length="40" name="resolved_at" type="glide_date_time"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
         <element label="Transformer" max_length="32" name="transformer" reference="x_1966159_utilit_0_transformer" type="reference"/>
-        <element label="Short description" max_length="255" name="short_description" type="string_full_utf8"/>
+        <element label="area" max_length="32" name="area" reference="x_1966159_utilit_0_area" type="reference"/>
         <index name="index">
-            <element name="sys_class_name"/>
+            <element name="area"/>
         </index>
         <index name="index2">
-            <element name="transformer"/>
+            <element name="sys_class_name"/>
         </index>
         <index name="index3">
-            <element name="area"/>
+            <element name="transformer"/>
         </index>
         <index name="index4">
             <element name="work_orders"/>

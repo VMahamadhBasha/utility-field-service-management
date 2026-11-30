@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-23 16:51:04</sys_created_on>
+            <sys_id>767d39a9c7db4226a24cb9f46e3cc9d5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>request_type</sys_name>
             <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-11-23 16:51:04</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>702167c797dc4ed4b2f0bbe2d790ec67</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:04</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-11-23 16:51:04</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>3a4f654e248c4deaa1da640fd4cb31b9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:04</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-11-23 16:51:04</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>9ca4bfdcfd1b4e39837785c012446ec8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:04</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-11-23 16:51:04</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>3dbec7b81dea47efa454005a326cf09d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:04</sys_updated_on>

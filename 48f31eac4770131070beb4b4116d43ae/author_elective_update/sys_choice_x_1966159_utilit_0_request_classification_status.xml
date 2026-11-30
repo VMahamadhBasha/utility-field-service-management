@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-23 16:51:03</sys_created_on>
+            <sys_id>071980ee4cb04df6a948ef5f7b004961</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>classification_status</sys_name>
             <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-11-23 16:51:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>8b1c1e03d6f74cd8a4b3cc3a9d07a016</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:03</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-11-23 16:51:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>7e144855158643d7b0c7ce4531e76513</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:03</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-11-23 16:51:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>f385e548747242e2800cef1009bff5df</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:03</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-11-23 16:51:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>64a20e96019e45d0814658e1ff5388ff</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:03</sys_updated_on>

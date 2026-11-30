@@ -6,6 +6,7 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-23 16:30:06</sys_created_on>
+            <sys_id>ee20c1f773794d129c393104f0e0cf9b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>status</sys_name>
             <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-11-23 16:51:04</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>9d0dc669594e49eb93fdc8c84591824f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:04</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-11-23 16:51:04</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>f49cf1640e59475faf28e14988a80750</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:04</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-11-23 16:51:04</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>2d600cd308e54c179585830c17dfaa31</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-23 16:51:04</sys_updated_on>
