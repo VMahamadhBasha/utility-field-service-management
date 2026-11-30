@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e319efa6a83813107f44185d1cb9e682" extends="task" label="Work Orders" max_length="40" name="x_1966159_utilit_0_work_orders" type="collection">
+        <element label="resolution" max_length="255" name="resolution" type="string_full_utf8"/>
+        <element label="Rejection reason" max_length="255" name="rejection_reason" type="string_full_utf8"/>
+        <element label="Allocated End Time" max_length="40" name="allocated_end_time" type="glide_date_time"/>
+        <element label="Requests" max_length="32" name="requests" reference="x_1966159_utilit_0_requests" type="reference"/>
+        <element label="Permit cleared" max_length="40" name="permit_cleared" type="boolean"/>
+        <element label="Restoration status" max_length="255" name="restoration_status" type="string_full_utf8"/>
+        <element label="dispatcher" max_length="32" name="dispatcher" reference="sys_user" type="reference"/>
+        <element label="Reassign count" max_length="40" name="reassign_count" type="integer"/>
+        <element label="Work order summary" max_length="255" name="work_order_summary" type="string_full_utf8"/>
+        <element label="Allocated Start Time" max_length="40" name="allocated_start_time" type="glide_date_time"/>
+    </element>
+</database>

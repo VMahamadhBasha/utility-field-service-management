@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="803ba366a87813107f44185d1cb9e645" extends="task" label="Work Permit" max_length="40" name="x_1966159_utilit_0_work_permit" type="collection">
+        <element label="Work order" max_length="32" name="work_order" reference="x_1966159_utilit_0_work_orders" type="reference"/>
+        <element label="Allocated Start time" max_length="40" name="allocated_start_time" type="glide_date_time"/>
+        <element label="Allocated End time" max_length="40" name="allocated_end_time" type="glide_date_time"/>
+        <element choice="3" default="line_shutdown" label="Permit type" max_length="40" name="permit_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="line_shutdown" value="line_shutdown"/>
+                <element inactive_on_update="false" label="work_at_height" value="work_at_height"/>
+                <element inactive_on_update="false" label="other" value="other"/>
+            </choice>
+        </element>
+        <element label="Safety notes" max_length="255" name="safety_notes" type="string_full_utf8"/>
+    </element>
+</database>
