@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9b73afeea87413107f44185d1cb9e6d6" extends="task" label="Requests" max_length="40" name="x_1966159_utilit_0_requests" type="collection">
+        <element label="Priority reason" max_length="255" name="priority_reason" type="string_full_utf8"/>
+        <element label="Requested load kw" max_length="20" name="requested_load_kw" type="decimal"/>
+        <element choice="1" choice_field="req_subtype" choice_table="x_1966159_utilit_0_request" label="Request subtype" max_length="40" name="request_subtype" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Incorrect Meter Operation" sequence="9" value="incorrect_meter_operation"/>
+                <element inactive_on_update="false" label="Meter Replacement" sequence="16" value="meter_replacement"/>
+                <element inactive_on_update="false" label="Other" sequence="18" value="other_meter_fault"/>
+                <element inactive_on_update="false" label="Complete Power Failure" sequence="2" value="complete_power_failure"/>
+                <element inactive_on_update="false" label="Distribution Line Inspection" sequence="3" value="distribution_line_inspection"/>
+                <element inactive_on_update="false" label="Distribution Line Repair" sequence="4" value="distribution_line_repair"/>
+                <element inactive_on_update="false" label="Other" sequence="20" value="other_power_outage"/>
+                <element inactive_on_update="false" label="Scheduled Preventive Maintenance" sequence="22" value="scheduled_preventive_maintenance"/>
+                <element inactive_on_update="false" label="Transformer Maintenance" sequence="24" value="transformer_maintenance"/>
+                <element inactive_on_update="false" label="Meter Damaged" sequence="13" value="meter_damaged"/>
+                <element inactive_on_update="false" label="Feeder Inspection" sequence="7" value="feeder_inspection"/>
+                <element inactive_on_update="false" label="Voltage Fluctuation" sequence="25" value="voltage_fluctuation"/>
+                <element inactive_on_update="false" label="Feeder Repair" sequence="8" value="feeder_repair"/>
+                <element inactive_on_update="false" label="Industrial Connection" sequence="10" value="industrial_connection"/>
+                <element inactive_on_update="false" label="Meter Display Failure" sequence="14" value="meter_display_failure"/>
+                <element inactive_on_update="false" label="Meter Not Working" sequence="15" value="meter_not_working"/>
+                <element inactive_on_update="false" label="Other" sequence="17" value="other_maintenance"/>
+                <element inactive_on_update="false" label="Commercial Connection" sequence="1" value="commercial_connection"/>
+                <element inactive_on_update="false" label="Substation Maintenance" sequence="23" value="substation_maintenance"/>
+                <element inactive_on_update="false" label="Agricultural Connection" sequence="0" value="agricultural_connection"/>
+                <element inactive_on_update="false" label="Other" sequence="19" value="other_new_connection"/>
+                <element inactive_on_update="false" label="Partial Power Interruption" sequence="21" value="partial_power_interruption"/>
+                <element inactive_on_update="false" label="Domestic Connection" sequence="5" value="domestic_connection"/>
+                <element inactive_on_update="false" label="Low Voltage" sequence="12" value="low_voltage"/>
+                <element inactive_on_update="false" label="Intermittent Power Supply" sequence="11" value="intermittent_power_supply"/>
+                <element inactive_on_update="false" label="Emergency Equipment Maintenance" sequence="6" value="emergency_equipment_maintenance"/>
+            </choice>
+        </element>
+        <element label="transformer" max_length="32" name="transformer" reference="x_1966159_utilit_0_transformer" type="reference"/>
+        <element label="Service connection" max_length="32" name="service_connection" reference="x_1966159_utilit_0_svc_conn" type="reference"/>
+        <element choice="1" choice_field="request_type" choice_table="x_1966159_utilit_0_request" label="Request type" max_length="40" name="request_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Meter Fault" sequence="1" value="meter_fault"/>
+                <element inactive_on_update="false" label="Power Outage" sequence="0" value="power_outage"/>
+                <element inactive_on_update="false" label="Maintenance" sequence="3" value="maintenance"/>
+                <element inactive_on_update="false" label="New Connection" sequence="2" value="new_connection"/>
+            </choice>
+        </element>
+        <element label="Recommended actions" max_length="255" name="recommended_actions" type="string_full_utf8"/>
+        <element choice="1" label="Phase type" max_length="40" name="phase_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="three_phase" value="three_phase"/>
+                <element inactive_on_update="false" label="single_phase" value="single_phase"/>
+            </choice>
+        </element>
+        <element label="area" max_length="32" name="area" reference="x_1966159_utilit_0_area" type="reference"/>
+        <element label="outage" max_length="32" name="outage" reference="x_1966159_utilit_0_power_outage_details" type="reference"/>
+    </element>
+</database>
