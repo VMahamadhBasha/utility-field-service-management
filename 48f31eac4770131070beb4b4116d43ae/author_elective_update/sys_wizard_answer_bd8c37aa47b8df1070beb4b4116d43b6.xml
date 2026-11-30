@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="DELETE">
+        <active>true</active>
+        <answer>Requests</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Requests</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">dd21b6f78c5103100a22deb6dd2b4e61</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 04:58:40</sys_created_on>
+        <sys_id>bd8c37aa47b8df1070beb4b4116d43b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Requests</sys_name>
+        <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_update_name>sys_wizard_answer_bd8c37aa47b8df1070beb4b4116d43b6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 04:58:40</sys_updated_on>
+        <table/>
+        <target_url>x_1966159_utilit_0_requests.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</application>
+        <file_path/>
+        <instance_id>3d0c24963b6c0f5c986d048aa4e45ace</instance_id>
+        <instance_name>dev395670</instance_name>
+        <merge_base/>
+        <name>sys_wizard_answer_bd8c37aa47b8df1070beb4b4116d43b6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer"><sys_wizard_answer action="INSERT_OR_UPDATE"><active>true</active><answer>Requests</answer><button_label/><dependent_value/><element/><name>Requests</name><next_question/><order>100</order><payload_name/><question display_value="Task" name="Task">dd21b6f78c5103100a22deb6dd2b4e61</question><roles/><script/><sys_class_name>sys_wizard_answer</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-30 04:58:40</sys_created_on><sys_id>bd8c37aa47b8df1070beb4b4116d43b6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Requests</sys_name><sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package><sys_policy/><sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope><sys_update_name>sys_wizard_answer_bd8c37aa47b8df1070beb4b4116d43b6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-30 04:58:40</sys_updated_on><table/><target_url>x_1966159_utilit_0_requests.do</target_url><type>1</type></sys_wizard_answer></record_update>]]></payload>
+        <payload_hash>400289822</payload_hash>
+        <record_name>Requests</record_name>
+        <reverted_from/>
+        <source>0642bb124700131070beb4b4116d4369</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2026-10-23 02:48:19</sys_created_on>
+        <sys_id>6af68472473cdf1070beb4b4116d43a5</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>1a166a8c5380000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Answer</type>
+        <update_guid>2af68472163cdf1001fa57638fe718a5</update_guid>
+        <update_guid_history>2af68472163cdf1001fa57638fe718a5:400289822</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 05:44:18</sys_created_on>
+        <sys_db_object display_value="" name="sys_wizard_answer">sys_wizard_answer</sys_db_object>
+        <sys_id>194202f150044cf085a4fad8eff2c2a1</sys_id>
+        <sys_metadata>bd8c37aa47b8df1070beb4b4116d43b6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Requests</sys_name>
+        <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+        <sys_parent display_value="Task">dd21b6f78c5103100a22deb6dd2b4e61</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_scope_delete display_value="">74199debbf1748c0b81ea6f2446ec840</sys_scope_delete>
+        <sys_update_name>sys_wizard_answer_bd8c37aa47b8df1070beb4b4116d43b6</sys_update_name>
+        <sys_update_version display_value="sys_wizard_answer_bd8c37aa47b8df1070beb4b4116d43b6">6af68472473cdf1070beb4b4116d43a5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 05:44:18</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
