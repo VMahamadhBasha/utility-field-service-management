@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>labelCacheCleanUpExecuted=true</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>main_request_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current.request_type","label":"Trigger - Record Created➛Requests Record➛Request type","reference":"","reference_display":"Request type","type":"choice","base_type":"choice","parent_table_name":"x_1966159_utilit_0_requests","column_name":"request_type","choices":[{"label":null,"value":null,"order":0.0}],"usedInstances":{"373159aa-1959-4a98-924a-18fc19418193":["condition"],"8a4e4c4b-faee-44df-af13-22b9f3a71fec":["condition"],"4212d002-27ed-419e-82c6-85d2afea28d0":["condition"]},"attributes":null}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Main Request Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 16:51:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>059f523a5c3013107f44abaf5d1c6525</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>Main Request Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_update_name>sys_hub_flow_059f523a5c3013107f44abaf5d1c6525</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 17:07:36</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>4153267e5c7013107f44abaf5d1c656b</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_variable_value action="delete_multiple" query="document_key=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=059f523a5c3013107f44abaf5d1c6525^sys_idNOT INcd9f523a5c3013107f44abaf5d1c6527"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>059f523a5c3013107f44abaf5d1c6525</id>
+        <name>Main Request Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 16:51:03</sys_created_on>
+        <sys_id>cd9f523a5c3013107f44abaf5d1c6527</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 16:51:03</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=cd9f523a5c3013107f44abaf5d1c6527"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=059f523a5c3013107f44abaf5d1c6525^sys_idNOT IN51af1a3a5c3013107f44abaf5d1c6518,b8af963a5c3013107f44abaf5d1c65b5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Main Request Flow">059f523a5c3013107f44abaf5d1c6525</model>
+        <model_id>059f523a5c3013107f44abaf5d1c6525</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_059f523a5c3013107f44abaf5d1c6525</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 16:51:20</sys_created_on>
+        <sys_id>51af1a3a5c3013107f44abaf5d1c6518</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 16:51:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=51af1a3a5c3013107f44abaf5d1c6518"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Main Request Flow">059f523a5c3013107f44abaf5d1c6525</model>
+        <model_id>059f523a5c3013107f44abaf5d1c6525</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_059f523a5c3013107f44abaf5d1c6525</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 16:51:18</sys_created_on>
+        <sys_id>b8af963a5c3013107f44abaf5d1c65b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 16:51:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b8af963a5c3013107f44abaf5d1c65b5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=059f523a5c3013107f44abaf5d1c6525^sys_idNOT INc2cf567a5c3013107f44abaf5d1c657a"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Main Request Flow">059f523a5c3013107f44abaf5d1c6525</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 16:51:56</sys_created_on>
+        <sys_id>c2cf567a5c3013107f44abaf5d1c657a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 17:05:40</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/91Z2W7bOBT9FUFPU8AFtHiJ89baKSZAJsE47sxDkBEoibSJ0pRLUUrcIP8+pBZroxw7soskT4Yvt3MP7z2XpO6edAJcSPRzfRJQH3McUL2nY8oho4DMN2somry8KRRtK0B9wAO20c8RICHs6YgFqzlcrQngcGsMmA+Zfm4aRk+PAYng7Sa89MVkYgoKVpVp9ayLsP138bf45+NQzLb5p2L0lpj4DFL9/O6+p68BE7NwucbTFu8Vpj/SJaqdsVx4OATAh8DwbNO2LMOwzvqmO7Rd0/JtAF0kRqm4UIDlClqk7ao+XDaUiYCPHFIf+luWmmQyCPwbSgrDUjiX+rQCjyH+JVbuG3IyBhEUHnowbd3+dTL2UjOaAg5uOYs8HjGYkxNgD4YpNz5EICJ8UralHW7Wib/JEA5cko8OSLSi1ykt+naCfLOEJQoFCLiWrkrsYnEZJbfL4GGWg/yGaUJL5iQJPEC2/wDnDLsRl3Ce9AdAeejwwAG+75Q4P9flxJKXwIdkWqwn7HixgMzBdB3xUH/u6eEmnBAQhgVqQZfzM5KLpj5ko53E4dRbOc5jeM2/eBzHeWg/94qcYREVA5zttjYzJyFyS/kVDgW+uydBBvwZpXv32RTc5ORlHqE8kmYR1QKqeRETrHFNRIuWL6YlIGWEocsVWGRuiYkJ9HgpxND3sPzvLxyGmC5KzrRhSTo0wZBNGVHKVDcM98cUleaWxDV/auJyBGUxTYRciCxjJHXFNGwXmcbIGADk24bhWSVlacJrxc1rIVRRmNx4EnU5jrYUabIrcOq7kzlklNNsryyIqymUE/OskrhO0MwjQbOem0prHyS124hOzdNqYO9yrabQec69VqKBHwMxws99PFxx9xRbRIIHIevdhRYFDC5YEFG/rnByCQ2L30qP00isC7wfu1EUPbQ/sm3+9NbkttiUPNAB3ZxEaG1kumPYh4bQV1tIqzsYj10PWAiNhiNomTWhLYAp0X4sgX0hYmJVyLWJrTIHYlXqHCCzHQA2JPdggN3FNotppdSmbe9VVB+WkDoCPHOIlM2Gti4I9mHedlzpaCwdF2JxfPlAZ2NvYI5G3kjc/oR8oD50gdm3BmA8Gtpng5p8NMDtAs4VXJUF5So1/ZbboAiTBFuLsHxPm97AzfB9pUgIOZd1tPPhIxkO0vVKdV9utJaoW8A0uUnaZdFRu4WiiifPD6c6jAR82TiGCCRfhb2CRB5yrwP6WYHuhNdRKm5H+xDXguytHZpqERVXN+EEd1TYPxuMka3WPjRWaV8Brx34xzlE7RlFcWs8qk5T++Z0rJSG1uPPK9KyFmHlc9GOg9uxSDGPTop1OlLszofFPI1bL+avAfuui2dyVjpaBQ0odAKkrAEYadn7L/Q1d6PxJRRsE3FhECtrEsYJi1R6EWiUUGHWsgPZyaqj3JM6KdNAEw0a+y20nKZE1uLm1C8M0B+BwcBuuSKM6y8MKogvePBxCubB0RWrgnVn1Txs3vqcyrpZysVqMO1ZEY/qtbosdvNaWRhf8rp7ydv1PqJA8R6L2Tx7Pa8Vr4QjJ0n7SnJm3z13KWCr/tW/QTw65ng4NAdjJ+KYYO4YDpOVIORhUwdnRUtXPfSQB8YWbPlobhglPczZqXnAFSSVNS8Zpl2nDQUvu1QvJXYf0Tt7T9/Ju+YAwkTsqJMyHQYRS1yeXUxuZlPn3y/zyZ8XM2d2cTufXU7mF9NX5kjG2jcMiQwQGq3cJKFVuXP/PwL1ixhgIgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=059f523a5c3013107f44abaf5d1c6525^sys_idNOT IN25f262fa5c7013107f44abaf5d1c65fa,e513aefa5c7013107f44abaf5d1c658f,3b23e63e5c7013107f44abaf5d1c654f"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">29f262fa5c7013107f44abaf5d1c65f9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Main Request Flow">059f523a5c3013107f44abaf5d1c6525</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 17:05:49</sys_created_on>
+        <sys_id>25f262fa5c7013107f44abaf5d1c65fa</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 17:06:43</sys_updated_on>
+        <ui_id>373159aa-1959-4a98-924a-18fc19418193</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/aQBD9K9aekWXjgBpuEVGkSm0jNVEubWSN12NYdb3r7AeEIv57Z/0BqKEqKD32xr6dmX3vMQ+2THvXeGcf9Y21YqHY7NvziAkVMPq8ZaJkM3YNk2qSJhOejafZOEnGH67SYpoV6bjMAK+mbMQU1EiVXKtSOKEVQSuQPmDb7dwgOCzzNObeGFQuNvji0brcbRrc7b77JMlKheuc+hXyfkApbCNh8/TeOXwpZEnlnbgGDHF1aNhs+9vVuWIlFCipdH6k9oQBgRRB1hmhFv35U9/6MIDalIHKOBkxfHWoSiQSFUiLI1aDKsFps2EzZzwBpL+8V3Kzr1gK5WgaC7WvVvzEMClJQmWFpItjd7s/5r2pHVzdggOi4rnzpi/lSy042s6REivw0s2Psa7gvmlVti0OCjl0a+lr9aUzg+0HDN8hId4SCWyC0sC9F1I9LPX668DyTqjWlf5Sag5yfwJH3hXeBT5bhhJrGpTX0DTkaN4YvRJtM3Gp44WkQ1xJvaZHw4bH0K5FTMZCfEf4bQs/gRFBxWcaQ820Cza33Ihm0NY+znYjZjd2LsHag0YyN3/xgWGnuNeWd/aElnbQDT28wl7GbtRnq0qgSq95enrdIDuxWnkLHAImqsgtMeqzEIU1i4SNKAfRIQfD9dtcXdp+WZzO0PcmTlGXkj8rvyRZ6V+S1SNnRWsy+Z+sdycr0CzACp63/zM0Lvy4/cNoPYdodI/uzebCErfHgH0c/t3CxYY2SvBjaK3Nj6DqgO1+AR8NB6AnBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6113aefa5c7013107f44abaf5d1c658f</block>
+        <comment/>
+        <connected_to>373159aa-1959-4a98-924a-18fc19418193</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Main Request Flow">059f523a5c3013107f44abaf5d1c6525</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 17:06:22</sys_created_on>
+        <sys_id>e513aefa5c7013107f44abaf5d1c658f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 17:06:43</sys_updated_on>
+        <ui_id>8a4e4c4b-faee-44df-af13-22b9f3a71fec</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0bPxtjOWra8lZTCYFthLX3ZirmWrxMxWXL1kdQL+e+78kcStoyltI97i8790DknOsmWae9a7+y9vrJWLBWbf3uMmVABo89bJio2Z3UKdfaBZ3yWX87yNM3fv8vKy1mZ5dUMEDIWMwUNUifXqhJOaEXQGqQP2Ha7MAgOqyJLuDcGlUsMPnm0rnBdi7vdd5+ms6pBh6aowUtH05WwrYTu4VVL+ErIinoHWS0Y6Otsvv2tdK5MCSVKal0c6TwhPTAiyDoj1HI8fxpH7yZQmypQydOY4bNDVSGRqEFajFkDqgKnTcfmzngCSHx1q2S371gJ5WgbC73PVvzEsClNQ2eNpIvjUN0fi9HRAa6vwQFR8dx5M7bylRYc7eBIhb2Ji2NsaLhte5X9iINSTtNa+kZ9Gcxg+wXTF0iIt0QC26A0cB+F1Hcrvfk6sbwRqndlLErNQe5P4Mi70rvAZ8tQYkOLigbalhwtWqPXoh8mLk2ylHRIaqk3dGl42wnwQDwhYyG5Ify6hx/AiKDiM62hYXoLtrDciHbS1l/OdjGznV1IsPagkcwtnnxgOCgetRWDPWGkX3RFF69xlLGLz0tVfuJpFT1wiJaoI7fCaAxCFJ5ZJGykcBPRjMJe8FT+M1QvHX/TOOWn4hQNKfm78pckK/tHskbkrGhdXPxP1quTFWiWYAUv+n8YWhd+3N4wWo8hGsOle7O5sMTtPmAfp/+1UOjoRQl+DG20+RFUHbDdL/ADDkQhBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b323e63e5c7013107f44abaf5d1c654f</block>
+        <comment/>
+        <connected_to>373159aa-1959-4a98-924a-18fc19418193</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Main Request Flow">059f523a5c3013107f44abaf5d1c6525</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 17:06:48</sys_created_on>
+        <sys_id>3b23e63e5c7013107f44abaf5d1c654f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 17:07:25</sys_updated_on>
+        <ui_id>4212d002-27ed-419e-82c6-85d2afea28d0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8FYFnQZDkJmh9CxwEKNA2QBPk0gbCilrZRClS4cOOavjfu9TDNloXdZAcexOHu8uZEUfaMu1d652911fWiqVi82+PMRMqYPS8ZaJic1anUGcfeMZn+eUsT9P8/busvJyVWV7NACFjMVPQIFVyrSrhhFYErUH6gG23C4PgsCqyhHtjULnE4JNH6wrXtbjbffdpOqtavUFTECFYIrVXwrYSuofXTeErISsqHoS1YIinQ8Pm29+2zhUqoURJpYsjpSfEB0oEWWeEWo7rT2Pr3QRqUwUqeRozfHaoKiQSNUiLMWtAVeC06djcGU8Aqa9ulez2FSuhHE1jofbZip8YJqVpqKyRdHEcdvfLYrR0gOtrcEBUPHfejKV8pQVHOzhSYQ1eusUxNhTctr3KvsVBKaduLX2jvgxmsP2A6Q0S4i2RwDYoDdxHIfXdSm++TixvhOpdGTel5iD3K3DkXeld4LNlKLGhQUUDbUuOFq3Ra9E3E5cmWUpaJLXUGzo03O4EeCCekLGQ3BB+3cMPYERQ8ZnGUDPdBVtYbkQ7aesPZ7uY2c4uJFh70EjmFk8+MBwUj9qKwZ7Q0g+6ooPXOMrYxeflKj9xtYoeOIRL1JFbYTQmIQrXLBI26lMQDSmIyAt67XRboj9j9eL+Nw1UfipQ0ZCTv2t/Sbayf2RrRM4K18XF/2y9OluBZglW8KL/y9C48Hl7w3A9hnAMh+7N5sISt/uAfZz+bWGjoxsl+DG00eZHUHXAdr8A6rgjfiUHAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_059f523a5c3013107f44abaf5d1c6525</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 16:51:20</sys_created_on>
+        <sys_id>91af1a3a5c3013107f44abaf5d1c651e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 16:51:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_059f523a5c3013107f44abaf5d1c6525</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 16:51:20</sys_created_on>
+        <sys_id>9dafd63a5c3013107f44abaf5d1c65a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 16:51:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=059f523a5c3013107f44abaf5d1c6525"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=059f523a5c3013107f44abaf5d1c6525"/>
+</record_update>
