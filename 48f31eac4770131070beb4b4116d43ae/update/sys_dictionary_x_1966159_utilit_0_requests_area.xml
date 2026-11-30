@@ -13,7 +13,7 @@
         <choice/>
         <choice_field/>
         <choice_table/>
-        <column_label>area</column_label>
+        <column_label>Area</column_label>
         <comments/>
         <create_roles/>
         <default_value/>
@@ -52,14 +52,14 @@
         <staged>false</staged>
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-11-30 03:16:04</sys_created_on>
-        <sys_name>area</sys_name>
+        <sys_created_on>2026-11-30 06:05:29</sys_created_on>
+        <sys_name>Area</sys_name>
         <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
         <sys_policy/>
         <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
         <sys_update_name>sys_dictionary_x_1966159_utilit_0_requests_area</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-30 03:16:04</sys_updated_on>
+        <sys_updated_on>2026-11-30 06:05:29</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

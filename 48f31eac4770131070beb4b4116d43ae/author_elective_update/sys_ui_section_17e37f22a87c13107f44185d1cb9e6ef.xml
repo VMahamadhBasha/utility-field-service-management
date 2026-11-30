@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New Section" section_id="17e37f22a87c13107f44185d1cb9e6ef" sys_domain="global" table="x_1966159_utilit_0_requests" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-30 04:21:18</sys_created_on>
+            <sys_id>52f3f362a87c13107f44185d1cb9e6fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New Section" display_value="New Section" name="x_1966159_utilit_0_requests" sys_domain="global" view="Default view">17e37f22a87c13107f44185d1cb9e6ef</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-30 04:21:18</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-30 04:21:18</sys_created_on>
+            <sys_id>1af3f362a87c13107f44185d1cb9e6fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New Section" display_value="New Section" name="x_1966159_utilit_0_requests" sys_domain="global" view="Default view">17e37f22a87c13107f44185d1cb9e6ef</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-30 04:21:18</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New Section</caption>
+            <header>false</header>
+            <name>x_1966159_utilit_0_requests</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-30 04:21:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>17e37f22a87c13107f44185d1cb9e6ef</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1966159_utilit_0_requests</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+            <sys_update_name>sys_ui_section_17e37f22a87c13107f44185d1cb9e6ef</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-30 04:21:05</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</application>
+        <file_path/>
+        <instance_id>3d0c24963b6c0f5c986d048aa4e45ace</instance_id>
+        <instance_name>dev395670</instance_name>
+        <merge_base display_value="sys_ui_section_17e37f22a87c13107f44185d1cb9e6ef">cf9c77ea47b8df1070beb4b4116d436b</merge_base>
+        <name>sys_ui_section_17e37f22a87c13107f44185d1cb9e6ef</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New Section" section_id="17e37f22a87c13107f44185d1cb9e6ef" sys_domain="global" table="x_1966159_utilit_0_requests" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>work_notes</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-30 04:21:18</sys_created_on><sys_id>52f3f362a87c13107f44185d1cb9e6fe</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New Section" display_value="New Section" name="x_1966159_utilit_0_requests" sys_domain="global" view="Default view">17e37f22a87c13107f44185d1cb9e6ef</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-30 04:21:18</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-30 04:21:18</sys_created_on><sys_id>1af3f362a87c13107f44185d1cb9e6fe</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New Section" display_value="New Section" name="x_1966159_utilit_0_requests" sys_domain="global" view="Default view">17e37f22a87c13107f44185d1cb9e6ef</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-30 04:21:18</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New Section</caption><header>false</header><name>x_1966159_utilit_0_requests</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-30 04:21:05</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>17e37f22a87c13107f44185d1cb9e6ef</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1966159_utilit_0_requests</sys_name><sys_overrides/><sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package><sys_policy/><sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope><sys_update_name>sys_ui_section_17e37f22a87c13107f44185d1cb9e6ef</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-30 04:21:05</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1587766140</payload_hash>
+        <record_name>Requests</record_name>
+        <reverted_from/>
+        <source>0642bb124700131070beb4b4116d4369</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2026-10-23 02:48:19</sys_created_on>
+        <sys_id>d39c77ea47b8df1070beb4b4116d43a5</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>1a166a8c5380000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Form Layout</type>
+        <update_guid>8b9c77eaeeb8df106db74580ce85b7a4</update_guid>
+        <update_guid_history>8b9c77eaeeb8df106db74580ce85b7a4:0,839c77ea98b8df102e120f6ea47cd27d:0,8f9c77eabeb8df10d47ddc037f175c6b:1941738476</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 05:44:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>22520a7661874fde8ac3caf2d12a09d9</sys_id>
+        <sys_metadata>17e37f22a87c13107f44185d1cb9e6ef</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1966159_utilit_0_requests</sys_name>
+        <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+        <sys_parent display_value="">9b73afeea87413107f44185d1cb9e6d6</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_scope_delete display_value="">74199debbf1748c0b81ea6f2446ec840</sys_scope_delete>
+        <sys_update_name>sys_ui_section_17e37f22a87c13107f44185d1cb9e6ef</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_17e37f22a87c13107f44185d1cb9e6ef">d39c77ea47b8df1070beb4b4116d43a5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 05:44:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="DELETE">
+        <category display_value="" name="x_1966159_utilit_0_requests">x_1966159_utilit_0_requests</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>RCT</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 05:46:41</sys_created_on>
+        <sys_id>518708b2473cdf1070beb4b4116d437d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RCT</sys_name>
+        <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_update_name>sys_number_518708b2473cdf1070beb4b4116d437d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 05:46:41</sys_updated_on>
+    </sys_number>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</application>
+        <file_path/>
+        <instance_id>3d0c24963b6c0f5c986d048aa4e45ace</instance_id>
+        <instance_name>dev395670</instance_name>
+        <merge_base/>
+        <name>sys_number_518708b2473cdf1070beb4b4116d437d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number"><sys_number action="INSERT_OR_UPDATE"><category display_value="" name="x_1966159_utilit_0_requests">x_1966159_utilit_0_requests</category><maximum_digits>7</maximum_digits><number>1000</number><prefix>RCT</prefix><sys_class_name>sys_number</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-30 05:46:41</sys_created_on><sys_id>518708b2473cdf1070beb4b4116d437d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>RCT</sys_name><sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package><sys_policy/><sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope><sys_update_name>sys_number_518708b2473cdf1070beb4b4116d437d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-30 05:46:41</sys_updated_on></sys_number></record_update>]]></payload>
+        <payload_hash>-423819199</payload_hash>
+        <record_name>RCT</record_name>
+        <reverted_from/>
+        <source>bca5128a47f0db1070beb4b4116d433d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 05:46:41</sys_created_on>
+        <sys_id>dd8708b2473cdf1070beb4b4116d4396</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a22afdbcdf0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 05:46:41</sys_updated_on>
+        <type>Number</type>
+        <update_guid>9d8708b2cb3cdf1055554a47ed3c3595</update_guid>
+        <update_guid_history>9d8708b2cb3cdf1055554a47ed3c3595:-423819199</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 05:50:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_number">sys_number</sys_db_object>
+        <sys_id>c32c40921be74c60a49590ef13bd8240</sys_id>
+        <sys_metadata>518708b2473cdf1070beb4b4116d437d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RCT</sys_name>
+        <sys_package display_value="Utility Field Service Management" source="x_1966159_utilit_0">48f31eac4770131070beb4b4116d43ae</sys_package>
+        <sys_parent display_value="">05070872473cdf1070beb4b4116d4374</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Utility Field Service Management">48f31eac4770131070beb4b4116d43ae</sys_scope>
+        <sys_scope_delete display_value="">74199debbf1748c0b81ea6f2446ec840</sys_scope_delete>
+        <sys_update_name>sys_number_518708b2473cdf1070beb4b4116d437d</sys_update_name>
+        <sys_update_version display_value="sys_number_518708b2473cdf1070beb4b4116d437d">dd8708b2473cdf1070beb4b4116d4396</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 05:50:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
